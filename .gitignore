@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor / backup files
+*.bak
+
+# Files exceeding GitHub's 100 MB hard limit (use Git LFS to track these)
+Exercises/HW3/mnist_6n8n9.npz
+Exercises/HW3/hw3-v2/mnist_6n8n9.npz
